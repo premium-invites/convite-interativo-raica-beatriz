@@ -17,20 +17,20 @@
    =========================================================================== */
 window.CONFIG = {
   // 1. IDENTIDADE DO EVENTO
-  nome: "Nome da Cliente",
+  nome: "Raica Beatriz",
   idade: "XV",
-  dataEvento: "2027-07-03T19:30:00-03:00", // ISO com fuso do local do evento
-  local: "Nome do espaço",
+  dataEvento: "2027-02-12T22:00:00-03:00", // ISO com fuso do local do evento
+  local: "Real Liberty",
 
   // 2. CONTATOS E LINKS (substituir os exemplos, não reutilizar dados de clientes)
   whatsapp: {
-    numero: "", // DDI + DDD + número, APENAS DÍGITOS, ex.: 5588999999999
-    mensagem: "Olá! Gostaria de confirmar minha presença."
+    numero: "5591998403963", // DDI + DDD + número, APENAS DÍGITOS, ex.: 5588999999999
+    mensagem: "Olá! Gostaria de confirmar minha presença no aniversário da Raica Beatriz."
   },
-  mapa: "", // URL completa do Google Maps
+  mapa: "https://www.google.com/maps/place/R.+Domingos+Marreiros,+298+-+Umarizal,+Bel%C3%A9m+-+PA,+66055-210/@-1.4465281,-48.4848763,21z/data=!4m15!1m8!3m7!1s0x92a48e98dec5fc63:0x5e4a711f432bcc6!2sR.+Domingos+Marreiros,+298+-+Umarizal,+Bel%C3%A9m+-+PA,+66055-210!3b1!8m2!3d-1.4466588!4d-48.4847019!16s%2Fg%2F11sbl3rwg6!3m5!1s0x92a48e98dec5fc63:0x5e4a711f432bcc6!8m2!3d-1.4466588!4d-48.4847019!16s%2Fg%2F11sbl3rwg6?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D", // URL completa do Google Maps
   contatoStudio: {
-    numero: "", // WhatsApp do estúdio para o pop-up Info
-    mensagem: "Olá! Quero conhecer os convites da Premium Invites."
+    numero: "5588988692212", // WhatsApp do estúdio para o pop-up Info
+    mensagem: "Olá! Vim pelo convite da Raica Beatriz e gostaria de conhecer os convites da Premium Invites."
   },
   album: {
     ativo: false, // true APENAS quando o álbum tiver sido contratado
@@ -76,8 +76,8 @@ window.CONFIG = {
   // INFO é SEMPRE ATIVO por padrão e não precisa estar aqui.
   funcionalidades: {
     carta: true,
-    video: false,       // requer assets/video.mp4
-    musica: false,      // requer assets/musica.m4a ou MP3 real (ver INSTRUCOES-DE-USO.md)
+    video: true,       // requer assets/video.mp4
+    musica: true,      // requer assets/musica.m4a ou MP3 real (ver INSTRUCOES-DE-USO.md)
     confirmar: true,
     localizacao: true,
     manual: true,
