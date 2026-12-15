@@ -156,6 +156,8 @@ window.CONFIG = {
   // Nenhuma destas posições precisa ser alterada para os botões Glass automáticos.
   // Copie estes dois blocos e substitua os correspondentes no config.js.
 // IMPORTANTE: mantenha principal.layout: "manual" para respeitar as posições editadas.
+// Copie estes dois blocos e substitua os correspondentes no config.js.
+// IMPORTANTE: mantenha principal.layout: "manual" para respeitar as posições editadas.
 hotspots: {
   "confirm": {
     "left": 10.97,
@@ -170,8 +172,8 @@ hotspots: {
     "height": 11.38
   },
   "gift": {
-    "left": 68,
-    "top": 62,
+    "left": 54.93,
+    "top": 74.14,
     "width": 20.24,
     "height": 11.05
   },
@@ -182,8 +184,8 @@ hotspots: {
     "height": 10.38
   },
   "manual": {
-    "left": 54.39,
-    "top": 74.55,
+    "left": 68.48,
+    "top": 62.3,
     "width": 20.24,
     "height": 10.83
   },
@@ -242,7 +244,7 @@ hotspots: {
     "height": 9
   }
 },
-
+   
   // 11. COMO APARECEM BOTÕES DENTRO DAS ARTES (Voltar/Pix/Contato)
   // Se a arte já tiver "Voltar" desenhado, deixe falso.
   botoesNasArtes: {
